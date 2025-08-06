@@ -1,0 +1,401 @@
+/* Clean White Theme for Financial Dashboard */
+
+/* Main container and background */
+.main {
+    background-color: #ffffff;
+}
+
+.main > div {
+    padding-top: 2rem;
+    background-color: #ffffff;
+}
+
+/* Remove default Streamlit styling */
+.stApp {
+    background-color: #ffffff;
+}
+
+/* Header styling - Clean and minimal */
+h1 {
+    color: #2c3e50;
+    font-weight: 300;
+    border-bottom: 1px solid #e8e9ea;
+    padding-bottom: 1rem;
+    margin-bottom: 2rem;
+    background-color: transparent;
+}
+
+h2, h3 {
+    color: #34495e;
+    font-weight: 400;
+}
+
+/* Sidebar - Clean white with subtle borders */
+.css-1d391kg, .css-1cypc63 {
+    background-color: #ffffff !important;
+    border-right: 1px solid #e8e9ea;
+}
+
+.css-1lcbmhc, .css-17eq0hr {
+    background-color: #ffffff !important;
+    border: 1px solid #e8e9ea;
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin-bottom: 1rem;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+/* Sidebar headers */
+.css-1d391kg h2 {
+    color: #2c3e50;
+    font-size: 1.1rem;
+    font-weight: 500;
+    margin-bottom: 1rem;
+}
+
+/* Input fields - Clean white with subtle borders */
+.stTextInput > div > div > input {
+    background-color: #ffffff !important;
+    border: 1px solid #d1d5db !important;
+    border-radius: 6px;
+    padding: 0.75rem;
+    font-size: 0.9rem;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.stTextInput > div > div > input:focus {
+    border-color: #3b82f6 !important;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1) !important;
+    outline: none;
+}
+
+/* Select boxes */
+.stSelectbox > div > div {
+    background-color: #ffffff !important;
+    border: 1px solid #d1d5db !important;
+    border-radius: 6px;
+    transition: border-color 0.2s ease;
+}
+
+.stSelectbox > div > div:hover {
+    border-color: #9ca3af;
+}
+
+/* Multi-select */
+.stMultiSelect div[data-baseweb="select"] {
+    background-color: #ffffff !important;
+    border: 1px solid #d1d5db !important;
+    border-radius: 6px;
+}
+
+/* Sliders */
+.stSlider > div > div > div {
+    background-color: #f8f9fa;
+}
+
+.stSlider > div > div > div > div {
+    background-color: #3b82f6;
+}
+
+/* Button styling - Clean and modern */
+.stButton > button {
+    background-color: #ffffff;
+    color: #374151;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    padding: 0.5rem 1rem;
+    font-weight: 500;
+    font-size: 0.9rem;
+    transition: all 0.2s ease;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.stButton > button:hover {
+    background-color: #f9fafb;
+    border-color: #9ca3af;
+    transform: translateY(-1px);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.stButton > button:active {
+    transform: translateY(0);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+/* Primary buttons */
+.stButton > button[kind="primary"] {
+    background-color: #3b82f6;
+    color: white;
+    border-color: #3b82f6;
+}
+
+.stButton > button[kind="primary"]:hover {
+    background-color: #2563eb;
+    border-color: #2563eb;
+}
+
+/* Download buttons */
+.stDownloadButton > button {
+    background-color: #10b981;
+    color: white;
+    border: 1px solid #10b981;
+    border-radius: 6px;
+    padding: 0.5rem 1rem;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.stDownloadButton > button:hover {
+    background-color: #059669;
+    border-color: #059669;
+}
+
+/* Metrics cards - Clean white cards */
+.metric-card {
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+    padding: 1.5rem;
+    border-radius: 8px;
+    text-align: center;
+    margin: 0.5rem 0;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.metric-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.metric-value {
+    font-size: 2rem;
+    font-weight: 600;
+    margin: 0.5rem 0;
+    color: #1f2937;
+}
+
+.metric-label {
+    font-size: 0.9rem;
+    color: #6b7280;
+    font-weight: 500;
+}
+
+/* Streamlit metrics */
+[data-testid="metric-container"] {
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+[data-testid="metric-container"] [data-testid="metric-value"] {
+    color: #1f2937;
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+[data-testid="metric-container"] [data-testid="metric-label"] {
+    color: #6b7280;
+    font-size: 0.9rem;
+}
+
+/* Chart containers - Clean white with subtle shadow */
+.plotly-chart {
+    background-color: #ffffff !important;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 1rem;
+    margin: 1rem 0;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+/* Tab styling - Clean white tabs */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 2px;
+    background-color: #f8f9fa;
+    border-radius: 6px;
+    padding: 4px;
+}
+
+.stTabs [data-baseweb="tab"] {
+    height: 40px;
+    background-color: transparent;
+    border-radius: 4px;
+    color: #6b7280;
+    font-weight: 500;
+    font-size: 0.9rem;
+    transition: all 0.2s ease;
+    border: none;
+}
+
+.stTabs [data-baseweb="tab"]:hover {
+    background-color: #ffffff;
+    color: #374151;
+}
+
+.stTabs [aria-selected="true"] {
+    background-color: #ffffff;
+    color: #1f2937;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+/* Info/Warning/Error boxes - Clean styling */
+.stInfo {
+    background-color: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-left: 4px solid #3b82f6;
+    border-radius: 6px;
+    padding: 1rem;
+    color: #1e40af;
+}
+
+.stWarning {
+    background-color: #fefce8;
+    border: 1px solid #fde047;
+    border-left: 4px solid #eab308;
+    border-radius: 6px;
+    padding: 1rem;
+    color: #92400e;
+}
+
+.stError {
+    background-color: #fef2f2;
+    border: 1px solid #fecaca;
+    border-left: 4px solid #ef4444;
+    border-radius: 6px;
+    padding: 1rem;
+    color: #dc2626;
+}
+
+.stSuccess {
+    background-color: #f0fdf4;
+    border: 1px solid #bbf7d0;
+    border-left: 4px solid #22c55e;
+    border-radius: 6px;
+    padding: 1rem;
+    color: #15803d;
+}
+
+/* Dataframe styling - Clean table */
+.dataframe {
+    background-color: #ffffff !important;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.dataframe th {
+    background-color: #f8f9fa !important;
+    color: #374151 !important;
+    font-weight: 600;
+    padding: 0.75rem;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.dataframe td {
+    padding: 0.75rem;
+    border-bottom: 1px solid #f3f4f6;
+    color: #1f2937;
+}
+
+/* Sidebar expander */
+.streamlit-expanderHeader {
+    background-color: #f8f9fa;
+    border: 1px solid #e5e7eb;
+    border-radius: 6px;
+    color: #374151;
+    font-weight: 500;
+}
+
+/* Loading spinner */
+.stSpinner > div {
+    border-color: #3b82f6 transparent transparent transparent;
+}
+
+/* Progress bar */
+.stProgress .stProgress-bar {
+    background-color: #3b82f6;
+}
+
+/* Divider */
+hr {
+    border: none;
+    border-top: 1px solid #e5e7eb;
+    margin: 2rem 0;
+}
+
+/* Clean scrollbars */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background-color: #f8f9fa;
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: #d1d5db;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background-color: #9ca3af;
+}
+
+/* Text styling */
+.stMarkdown {
+    color: #1f2937;
+}
+
+.stMarkdown h1, .stMarkdown h2, .stMarkdown h3 {
+    color: #1f2937;
+}
+
+.stMarkdown p {
+    color: #4b5563;
+    line-height: 1.6;
+}
+
+/* Code blocks */
+.stMarkdown pre {
+    background-color: #f8f9fa;
+    border: 1px solid #e5e7eb;
+    border-radius: 6px;
+    padding: 1rem;
+    color: #1f2937;
+}
+
+.stMarkdown code {
+    background-color: #f3f4f6;
+    color: #1f2937;
+    padding: 0.2rem 0.4rem;
+    border-radius: 3px;
+    font-size: 0.9em;
+}
+
+/* Remove Streamlit branding */
+footer {
+    visibility: hidden;
+}
+
+.stApp > header {
+    background-color: transparent;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .main > div {
+        padding: 1rem 0.5rem;
+    }
+    
+    h1 {
+        font-size: 1.5rem;
+    }
+    
+    .metric-value {
+        font-size: 1.5rem;
+    }
+}
